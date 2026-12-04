@@ -1,1 +1,3 @@
-# 02_github_repository
+# 02 GitHub Repository
+
+Виконав: Artem Palamarchuk
